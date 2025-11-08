@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>💰 Smart Expense Tracker</title>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+
+  <!-- Chart.js for chart visualization -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>💰 Smart Expense Tracker</h1>
+
+    <!-- Salary Section -->
+    <div class="salary-box">
+      <h3>Current Salary</h3>
+      <p id="salary">₹0</p>
+      <div class="salary-inputs">
+        <input type="number" id="salaryInput" placeholder="Enter salary..." />
+        <button id="updateSalary">Update</button>
+      </div>
+    </div>
+
+    <!-- Balance Section -->
+    <div class="balance-card">
+      <h3>Available Balance</h3>
+      <h2 id="balance">₹0</h2>
+    </div>
+
+    <!-- Income & Expense Summary -->
+    <div class="summary">
+      <div class="income-box">
+        <h4>Income</h4>
+        <p id="income">₹0</p>
+      </div>
+      <div class="expense-box">
+        <h4>Expense</h4>
+        <p id="expense">₹0</p>
+      </div>
+    </div>
+
+    <!-- Transaction Form -->
+    <div class="form">
+      <input type="text" id="text" placeholder="Enter description..." />
+      <input type="number" id="amount" placeholder="Enter amount (+/-)" />
+      <button id="addTransaction">Add Transaction</button>
+    </div>
+
+    <!-- Transaction List -->
+    <ul id="transactionList"></ul>
+
+    <!-- Chart -->
+    <div id="chartContainer">
+      <canvas id="expenseChart"></canvas>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
